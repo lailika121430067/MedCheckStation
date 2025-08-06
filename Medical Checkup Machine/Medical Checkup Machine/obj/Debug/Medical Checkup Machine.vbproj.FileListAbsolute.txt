@@ -1,0 +1,136 @@
+C:\Users\NanoNoa\Documents\Visual Studio 2015\Projects\Medical Checkup Machine\Medical Checkup Machine\bin\Debug\Medical Checkup Machine.exe.config
+C:\Users\NanoNoa\Documents\Visual Studio 2015\Projects\Medical Checkup Machine\Medical Checkup Machine\bin\Debug\Medical Checkup Machine.exe
+C:\Users\NanoNoa\Documents\Visual Studio 2015\Projects\Medical Checkup Machine\Medical Checkup Machine\bin\Debug\Medical Checkup Machine.pdb
+C:\Users\NanoNoa\Documents\Visual Studio 2015\Projects\Medical Checkup Machine\Medical Checkup Machine\bin\Debug\Medical Checkup Machine.xml
+C:\Users\NanoNoa\Documents\Visual Studio 2015\Projects\Medical Checkup Machine\Medical Checkup Machine\bin\Debug\Bunifu_UI_v1.5.3.dll
+C:\Users\NanoNoa\Documents\Visual Studio 2015\Projects\Medical Checkup Machine\Medical Checkup Machine\bin\Debug\ClosedXML.dll
+C:\Users\NanoNoa\Documents\Visual Studio 2015\Projects\Medical Checkup Machine\Medical Checkup Machine\bin\Debug\DocumentFormat.OpenXml.dll
+C:\Users\NanoNoa\Documents\Visual Studio 2015\Projects\Medical Checkup Machine\Medical Checkup Machine\bin\Debug\ExcelNumberFormat.dll
+C:\Users\NanoNoa\Documents\Visual Studio 2015\Projects\Medical Checkup Machine\Medical Checkup Machine\bin\Debug\MySql.Data.dll
+C:\Users\NanoNoa\Documents\Visual Studio 2015\Projects\Medical Checkup Machine\Medical Checkup Machine\bin\Debug\Google.Protobuf.dll
+C:\Users\NanoNoa\Documents\Visual Studio 2015\Projects\Medical Checkup Machine\Medical Checkup Machine\bin\Debug\ZstdNet.dll
+C:\Users\NanoNoa\Documents\Visual Studio 2015\Projects\Medical Checkup Machine\Medical Checkup Machine\bin\Debug\K4os.Compression.LZ4.Streams.dll
+C:\Users\NanoNoa\Documents\Visual Studio 2015\Projects\Medical Checkup Machine\Medical Checkup Machine\bin\Debug\BouncyCastle.Crypto.dll
+C:\Users\NanoNoa\Documents\Visual Studio 2015\Projects\Medical Checkup Machine\Medical Checkup Machine\bin\Debug\Ubiety.Dns.Core.dll
+C:\Users\NanoNoa\Documents\Visual Studio 2015\Projects\Medical Checkup Machine\Medical Checkup Machine\bin\Debug\System.Buffers.dll
+C:\Users\NanoNoa\Documents\Visual Studio 2015\Projects\Medical Checkup Machine\Medical Checkup Machine\bin\Debug\K4os.Compression.LZ4.dll
+C:\Users\NanoNoa\Documents\Visual Studio 2015\Projects\Medical Checkup Machine\Medical Checkup Machine\bin\Debug\K4os.Hash.xxHash.dll
+C:\Users\NanoNoa\Documents\Visual Studio 2015\Projects\Medical Checkup Machine\Medical Checkup Machine\bin\Debug\ClosedXML.pdb
+C:\Users\NanoNoa\Documents\Visual Studio 2015\Projects\Medical Checkup Machine\Medical Checkup Machine\bin\Debug\ClosedXML.xml
+C:\Users\NanoNoa\Documents\Visual Studio 2015\Projects\Medical Checkup Machine\Medical Checkup Machine\bin\Debug\DocumentFormat.OpenXml.xml
+C:\Users\NanoNoa\Documents\Visual Studio 2015\Projects\Medical Checkup Machine\Medical Checkup Machine\bin\Debug\ExcelNumberFormat.xml
+C:\Users\NanoNoa\Documents\Visual Studio 2015\Projects\Medical Checkup Machine\Medical Checkup Machine\bin\Debug\MySql.Data.xml
+C:\Users\NanoNoa\Documents\Visual Studio 2015\Projects\Medical Checkup Machine\Medical Checkup Machine\obj\Debug\Medical Checkup Machine.vbproj.Medical Checkup Machine.exe.config
+C:\Users\NanoNoa\Documents\Visual Studio 2015\Projects\Medical Checkup Machine\Medical Checkup Machine\obj\Debug\Medical_Checkup_Machine.about.resources
+C:\Users\NanoNoa\Documents\Visual Studio 2015\Projects\Medical Checkup Machine\Medical Checkup Machine\obj\Debug\Medical_Checkup_Machine.add_pasien.resources
+C:\Users\NanoNoa\Documents\Visual Studio 2015\Projects\Medical Checkup Machine\Medical Checkup Machine\obj\Debug\Medical_Checkup_Machine.dashboard.resources
+C:\Users\NanoNoa\Documents\Visual Studio 2015\Projects\Medical Checkup Machine\Medical Checkup Machine\obj\Debug\Medical_Checkup_Machine.edit_pasien.resources
+C:\Users\NanoNoa\Documents\Visual Studio 2015\Projects\Medical Checkup Machine\Medical Checkup Machine\obj\Debug\Medical_Checkup_Machine.welcome_page.resources
+C:\Users\NanoNoa\Documents\Visual Studio 2015\Projects\Medical Checkup Machine\Medical Checkup Machine\obj\Debug\Medical_Checkup_Machine.homepage.resources
+C:\Users\NanoNoa\Documents\Visual Studio 2015\Projects\Medical Checkup Machine\Medical Checkup Machine\obj\Debug\Medical_Checkup_Machine.instruksi.resources
+C:\Users\NanoNoa\Documents\Visual Studio 2015\Projects\Medical Checkup Machine\Medical Checkup Machine\obj\Debug\Medical_Checkup_Machine.lihat_data_pasien.resources
+C:\Users\NanoNoa\Documents\Visual Studio 2015\Projects\Medical Checkup Machine\Medical Checkup Machine\obj\Debug\Medical_Checkup_Machine.login.resources
+C:\Users\NanoNoa\Documents\Visual Studio 2015\Projects\Medical Checkup Machine\Medical Checkup Machine\obj\Debug\Medical_Checkup_Machine.Resources.resources
+C:\Users\NanoNoa\Documents\Visual Studio 2015\Projects\Medical Checkup Machine\Medical Checkup Machine\obj\Debug\Medical_Checkup_Machine.pasien.resources
+C:\Users\NanoNoa\Documents\Visual Studio 2015\Projects\Medical Checkup Machine\Medical Checkup Machine\obj\Debug\Medical_Checkup_Machine.pemeriksaan.resources
+C:\Users\NanoNoa\Documents\Visual Studio 2015\Projects\Medical Checkup Machine\Medical Checkup Machine\obj\Debug\Medical_Checkup_Machine.profil.resources
+C:\Users\NanoNoa\Documents\Visual Studio 2015\Projects\Medical Checkup Machine\Medical Checkup Machine\obj\Debug\Medical Checkup Machine.vbproj.GenerateResource.Cache
+C:\Users\NanoNoa\Documents\Visual Studio 2015\Projects\Medical Checkup Machine\Medical Checkup Machine\obj\Debug\Medical Checkup Machine.exe
+C:\Users\NanoNoa\Documents\Visual Studio 2015\Projects\Medical Checkup Machine\Medical Checkup Machine\obj\Debug\Medical Checkup Machine.xml
+C:\Users\NanoNoa\Documents\Visual Studio 2015\Projects\Medical Checkup Machine\Medical Checkup Machine\obj\Debug\Medical Checkup Machine.pdb
+C:\Users\NanoNoa\Documents\Visual Studio 2015\Projects\Medical Checkup Machine\Medical Checkup Machine\obj\Debug\Medical Checkup Machine.vbprojResolveAssemblyReference.cache
+C:\Users\NanoNoa\Documents\Visual Studio 2015\Projects\Medical Checkup Machine\Medical Checkup Machine\obj\Debug\Medical_Checkup_Machine.hasil_pemeriksaan.resources
+C:\Users\NanoNoa\Documents\Visual Studio 2015\Projects\Medical Checkup Machine\Medical Checkup Machine\obj\Debug\Medical_Checkup_Machine.admin_page.resources
+C:\Users\LAILIKA\Documents\Aplikasi TA\Medical Checkup Machine aplikasi (blm rev desain)\Medical Checkup Machine\Medical Checkup Machine\bin\Debug\Medical Checkup Machine.exe.config
+C:\Users\LAILIKA\Documents\Aplikasi TA\Medical Checkup Machine aplikasi (blm rev desain)\Medical Checkup Machine\Medical Checkup Machine\obj\Debug\Medical Checkup Machine.exe
+C:\Users\LAILIKA\Documents\Aplikasi TA\Medical Checkup Machine aplikasi (blm rev desain)\Medical Checkup Machine\Medical Checkup Machine\obj\Debug\Medical Checkup Machine.xml
+C:\Users\LAILIKA\Documents\Aplikasi TA\Medical Checkup Machine aplikasi (blm rev desain)\Medical Checkup Machine\Medical Checkup Machine\obj\Debug\Medical Checkup Machine.pdb
+C:\Users\LAILIKA\Documents\Aplikasi TA\Medical Checkup Machine aplikasi (blm rev desain)\Medical Checkup Machine\Medical Checkup Machine\bin\Debug\Medical Checkup Machine.exe
+C:\Users\LAILIKA\Documents\Aplikasi TA\Medical Checkup Machine aplikasi (blm rev desain)\Medical Checkup Machine\Medical Checkup Machine\bin\Debug\Medical Checkup Machine.pdb
+C:\Users\LAILIKA\Documents\Aplikasi TA\Medical Checkup Machine aplikasi (blm rev desain)\Medical Checkup Machine\Medical Checkup Machine\bin\Debug\Medical Checkup Machine.xml
+C:\Users\LAILIKA\Documents\Aplikasi TA\Medical Checkup Machine aplikasi (blm rev desain)\Medical Checkup Machine\Medical Checkup Machine\bin\Debug\ClosedXML.dll
+C:\Users\LAILIKA\Documents\Aplikasi TA\Medical Checkup Machine aplikasi (blm rev desain)\Medical Checkup Machine\Medical Checkup Machine\bin\Debug\DocumentFormat.OpenXml.dll
+C:\Users\LAILIKA\Documents\Aplikasi TA\Medical Checkup Machine aplikasi (blm rev desain)\Medical Checkup Machine\Medical Checkup Machine\bin\Debug\ExcelNumberFormat.dll
+C:\Users\LAILIKA\Documents\Aplikasi TA\Medical Checkup Machine aplikasi (blm rev desain)\Medical Checkup Machine\Medical Checkup Machine\bin\Debug\MySql.Data.dll
+C:\Users\LAILIKA\Documents\Aplikasi TA\Medical Checkup Machine aplikasi (blm rev desain)\Medical Checkup Machine\Medical Checkup Machine\bin\Debug\Google.Protobuf.dll
+C:\Users\LAILIKA\Documents\Aplikasi TA\Medical Checkup Machine aplikasi (blm rev desain)\Medical Checkup Machine\Medical Checkup Machine\bin\Debug\ZstdNet.dll
+C:\Users\LAILIKA\Documents\Aplikasi TA\Medical Checkup Machine aplikasi (blm rev desain)\Medical Checkup Machine\Medical Checkup Machine\bin\Debug\K4os.Compression.LZ4.Streams.dll
+C:\Users\LAILIKA\Documents\Aplikasi TA\Medical Checkup Machine aplikasi (blm rev desain)\Medical Checkup Machine\Medical Checkup Machine\bin\Debug\BouncyCastle.Crypto.dll
+C:\Users\LAILIKA\Documents\Aplikasi TA\Medical Checkup Machine aplikasi (blm rev desain)\Medical Checkup Machine\Medical Checkup Machine\bin\Debug\Ubiety.Dns.Core.dll
+C:\Users\LAILIKA\Documents\Aplikasi TA\Medical Checkup Machine aplikasi (blm rev desain)\Medical Checkup Machine\Medical Checkup Machine\bin\Debug\System.Buffers.dll
+C:\Users\LAILIKA\Documents\Aplikasi TA\Medical Checkup Machine aplikasi (blm rev desain)\Medical Checkup Machine\Medical Checkup Machine\bin\Debug\K4os.Compression.LZ4.dll
+C:\Users\LAILIKA\Documents\Aplikasi TA\Medical Checkup Machine aplikasi (blm rev desain)\Medical Checkup Machine\Medical Checkup Machine\bin\Debug\K4os.Hash.xxHash.dll
+C:\Users\LAILIKA\Documents\Aplikasi TA\Medical Checkup Machine aplikasi (blm rev desain)\Medical Checkup Machine\Medical Checkup Machine\bin\Debug\ClosedXML.pdb
+C:\Users\LAILIKA\Documents\Aplikasi TA\Medical Checkup Machine aplikasi (blm rev desain)\Medical Checkup Machine\Medical Checkup Machine\bin\Debug\ClosedXML.xml
+C:\Users\LAILIKA\Documents\Aplikasi TA\Medical Checkup Machine aplikasi (blm rev desain)\Medical Checkup Machine\Medical Checkup Machine\bin\Debug\DocumentFormat.OpenXml.xml
+C:\Users\LAILIKA\Documents\Aplikasi TA\Medical Checkup Machine aplikasi (blm rev desain)\Medical Checkup Machine\Medical Checkup Machine\bin\Debug\ExcelNumberFormat.xml
+C:\Users\LAILIKA\Documents\Aplikasi TA\Medical Checkup Machine aplikasi (blm rev desain)\Medical Checkup Machine\Medical Checkup Machine\bin\Debug\MySql.Data.xml
+C:\Users\LAILIKA\Documents\Aplikasi TA\Medical Checkup Machine aplikasi (blm rev desain)\Medical Checkup Machine\Medical Checkup Machine\obj\Debug\Medical Checkup Machine.vbprojResolveAssemblyReference.cache
+C:\Users\LAILIKA\Documents\Aplikasi TA\Medical Checkup Machine aplikasi (blm rev desain)\Medical Checkup Machine\Medical Checkup Machine\obj\Debug\Medical Checkup Machine.vbproj.Medical Checkup Machine.exe.config
+C:\Users\LAILIKA\Documents\Aplikasi TA\Medical Checkup Machine aplikasi (blm rev desain)\Medical Checkup Machine\Medical Checkup Machine\obj\Debug\Medical_Checkup_Machine.about.resources
+C:\Users\LAILIKA\Documents\Aplikasi TA\Medical Checkup Machine aplikasi (blm rev desain)\Medical Checkup Machine\Medical Checkup Machine\obj\Debug\Medical_Checkup_Machine.add_pasien.resources
+C:\Users\LAILIKA\Documents\Aplikasi TA\Medical Checkup Machine aplikasi (blm rev desain)\Medical Checkup Machine\Medical Checkup Machine\obj\Debug\Medical_Checkup_Machine.admin_page.resources
+C:\Users\LAILIKA\Documents\Aplikasi TA\Medical Checkup Machine aplikasi (blm rev desain)\Medical Checkup Machine\Medical Checkup Machine\obj\Debug\Medical_Checkup_Machine.dashboard.resources
+C:\Users\LAILIKA\Documents\Aplikasi TA\Medical Checkup Machine aplikasi (blm rev desain)\Medical Checkup Machine\Medical Checkup Machine\obj\Debug\Medical_Checkup_Machine.edit_pasien.resources
+C:\Users\LAILIKA\Documents\Aplikasi TA\Medical Checkup Machine aplikasi (blm rev desain)\Medical Checkup Machine\Medical Checkup Machine\obj\Debug\Medical_Checkup_Machine.welcome_page.resources
+C:\Users\LAILIKA\Documents\Aplikasi TA\Medical Checkup Machine aplikasi (blm rev desain)\Medical Checkup Machine\Medical Checkup Machine\obj\Debug\Medical_Checkup_Machine.hasil_pemeriksaan.resources
+C:\Users\LAILIKA\Documents\Aplikasi TA\Medical Checkup Machine aplikasi (blm rev desain)\Medical Checkup Machine\Medical Checkup Machine\obj\Debug\Medical_Checkup_Machine.homepage.resources
+C:\Users\LAILIKA\Documents\Aplikasi TA\Medical Checkup Machine aplikasi (blm rev desain)\Medical Checkup Machine\Medical Checkup Machine\obj\Debug\Medical_Checkup_Machine.instruksi.resources
+C:\Users\LAILIKA\Documents\Aplikasi TA\Medical Checkup Machine aplikasi (blm rev desain)\Medical Checkup Machine\Medical Checkup Machine\obj\Debug\Medical_Checkup_Machine.lihat_data_pasien.resources
+C:\Users\LAILIKA\Documents\Aplikasi TA\Medical Checkup Machine aplikasi (blm rev desain)\Medical Checkup Machine\Medical Checkup Machine\obj\Debug\Medical_Checkup_Machine.login.resources
+C:\Users\LAILIKA\Documents\Aplikasi TA\Medical Checkup Machine aplikasi (blm rev desain)\Medical Checkup Machine\Medical Checkup Machine\obj\Debug\Medical_Checkup_Machine.Resources.resources
+C:\Users\LAILIKA\Documents\Aplikasi TA\Medical Checkup Machine aplikasi (blm rev desain)\Medical Checkup Machine\Medical Checkup Machine\obj\Debug\Medical_Checkup_Machine.pasien.resources
+C:\Users\LAILIKA\Documents\Aplikasi TA\Medical Checkup Machine aplikasi (blm rev desain)\Medical Checkup Machine\Medical Checkup Machine\obj\Debug\Medical_Checkup_Machine.pemeriksaan.resources
+C:\Users\LAILIKA\Documents\Aplikasi TA\Medical Checkup Machine aplikasi (blm rev desain)\Medical Checkup Machine\Medical Checkup Machine\obj\Debug\Medical_Checkup_Machine.profil.resources
+C:\Users\LAILIKA\Documents\Aplikasi TA\Medical Checkup Machine aplikasi (blm rev desain)\Medical Checkup Machine\Medical Checkup Machine\obj\Debug\Medical Checkup Machine.vbproj.GenerateResource.Cache
+C:\Users\NanoNoa\Documents\Visual Studio 2015\Projects\Medical Checkup Machine\Medical Checkup Machine\bin\Debug\Medical Checkup Machine.exe.manifest
+C:\Users\NanoNoa\Documents\Visual Studio 2015\Projects\Medical Checkup Machine\Medical Checkup Machine\bin\Debug\Medical Checkup Machine.application
+C:\Users\NanoNoa\Documents\Visual Studio 2015\Projects\Medical Checkup Machine\Medical Checkup Machine\obj\Debug\Medical Checkup Machine.exe.manifest
+C:\Users\NanoNoa\Documents\Visual Studio 2015\Projects\Medical Checkup Machine\Medical Checkup Machine\obj\Debug\Medical Checkup Machine.application
+C:\Users\LAILIKA\Documents\Aplikasi TA\Medical Checkup Machine_BU_03\Medical Checkup Machine\Medical Checkup Machine\bin\Debug\Medical Checkup Machine.exe.config
+C:\Users\LAILIKA\Documents\Aplikasi TA\Medical Checkup Machine_BU_03\Medical Checkup Machine\Medical Checkup Machine\obj\Debug\Medical Checkup Machine.exe
+C:\Users\LAILIKA\Documents\Aplikasi TA\Medical Checkup Machine_BU_03\Medical Checkup Machine\Medical Checkup Machine\obj\Debug\Medical Checkup Machine.xml
+C:\Users\LAILIKA\Documents\Aplikasi TA\Medical Checkup Machine_BU_03\Medical Checkup Machine\Medical Checkup Machine\obj\Debug\Medical Checkup Machine.pdb
+C:\Users\LAILIKA\Documents\Aplikasi TA\Medical Checkup Machine_BU_03\Medical Checkup Machine\Medical Checkup Machine\bin\Debug\Medical Checkup Machine.exe.manifest
+C:\Users\LAILIKA\Documents\Aplikasi TA\Medical Checkup Machine_BU_03\Medical Checkup Machine\Medical Checkup Machine\bin\Debug\Medical Checkup Machine.application
+C:\Users\LAILIKA\Documents\Aplikasi TA\Medical Checkup Machine_BU_03\Medical Checkup Machine\Medical Checkup Machine\bin\Debug\Medical Checkup Machine.exe
+C:\Users\LAILIKA\Documents\Aplikasi TA\Medical Checkup Machine_BU_03\Medical Checkup Machine\Medical Checkup Machine\bin\Debug\Medical Checkup Machine.pdb
+C:\Users\LAILIKA\Documents\Aplikasi TA\Medical Checkup Machine_BU_03\Medical Checkup Machine\Medical Checkup Machine\bin\Debug\Medical Checkup Machine.xml
+C:\Users\LAILIKA\Documents\Aplikasi TA\Medical Checkup Machine_BU_03\Medical Checkup Machine\Medical Checkup Machine\bin\Debug\ClosedXML.dll
+C:\Users\LAILIKA\Documents\Aplikasi TA\Medical Checkup Machine_BU_03\Medical Checkup Machine\Medical Checkup Machine\bin\Debug\DocumentFormat.OpenXml.dll
+C:\Users\LAILIKA\Documents\Aplikasi TA\Medical Checkup Machine_BU_03\Medical Checkup Machine\Medical Checkup Machine\bin\Debug\ExcelNumberFormat.dll
+C:\Users\LAILIKA\Documents\Aplikasi TA\Medical Checkup Machine_BU_03\Medical Checkup Machine\Medical Checkup Machine\bin\Debug\MySql.Data.dll
+C:\Users\LAILIKA\Documents\Aplikasi TA\Medical Checkup Machine_BU_03\Medical Checkup Machine\Medical Checkup Machine\bin\Debug\Google.Protobuf.dll
+C:\Users\LAILIKA\Documents\Aplikasi TA\Medical Checkup Machine_BU_03\Medical Checkup Machine\Medical Checkup Machine\bin\Debug\ZstdNet.dll
+C:\Users\LAILIKA\Documents\Aplikasi TA\Medical Checkup Machine_BU_03\Medical Checkup Machine\Medical Checkup Machine\bin\Debug\K4os.Compression.LZ4.Streams.dll
+C:\Users\LAILIKA\Documents\Aplikasi TA\Medical Checkup Machine_BU_03\Medical Checkup Machine\Medical Checkup Machine\bin\Debug\BouncyCastle.Crypto.dll
+C:\Users\LAILIKA\Documents\Aplikasi TA\Medical Checkup Machine_BU_03\Medical Checkup Machine\Medical Checkup Machine\bin\Debug\Ubiety.Dns.Core.dll
+C:\Users\LAILIKA\Documents\Aplikasi TA\Medical Checkup Machine_BU_03\Medical Checkup Machine\Medical Checkup Machine\bin\Debug\System.Buffers.dll
+C:\Users\LAILIKA\Documents\Aplikasi TA\Medical Checkup Machine_BU_03\Medical Checkup Machine\Medical Checkup Machine\bin\Debug\K4os.Compression.LZ4.dll
+C:\Users\LAILIKA\Documents\Aplikasi TA\Medical Checkup Machine_BU_03\Medical Checkup Machine\Medical Checkup Machine\bin\Debug\K4os.Hash.xxHash.dll
+C:\Users\LAILIKA\Documents\Aplikasi TA\Medical Checkup Machine_BU_03\Medical Checkup Machine\Medical Checkup Machine\bin\Debug\ClosedXML.pdb
+C:\Users\LAILIKA\Documents\Aplikasi TA\Medical Checkup Machine_BU_03\Medical Checkup Machine\Medical Checkup Machine\bin\Debug\ClosedXML.xml
+C:\Users\LAILIKA\Documents\Aplikasi TA\Medical Checkup Machine_BU_03\Medical Checkup Machine\Medical Checkup Machine\bin\Debug\DocumentFormat.OpenXml.xml
+C:\Users\LAILIKA\Documents\Aplikasi TA\Medical Checkup Machine_BU_03\Medical Checkup Machine\Medical Checkup Machine\bin\Debug\ExcelNumberFormat.xml
+C:\Users\LAILIKA\Documents\Aplikasi TA\Medical Checkup Machine_BU_03\Medical Checkup Machine\Medical Checkup Machine\bin\Debug\MySql.Data.xml
+C:\Users\LAILIKA\Documents\Aplikasi TA\Medical Checkup Machine_BU_03\Medical Checkup Machine\Medical Checkup Machine\obj\Debug\Medical Checkup Machine.vbprojResolveAssemblyReference.cache
+C:\Users\LAILIKA\Documents\Aplikasi TA\Medical Checkup Machine_BU_03\Medical Checkup Machine\Medical Checkup Machine\obj\Debug\Medical Checkup Machine.vbproj.Medical Checkup Machine.exe.config
+C:\Users\LAILIKA\Documents\Aplikasi TA\Medical Checkup Machine_BU_03\Medical Checkup Machine\Medical Checkup Machine\obj\Debug\Medical_Checkup_Machine.about.resources
+C:\Users\LAILIKA\Documents\Aplikasi TA\Medical Checkup Machine_BU_03\Medical Checkup Machine\Medical Checkup Machine\obj\Debug\Medical_Checkup_Machine.add_pasien.resources
+C:\Users\LAILIKA\Documents\Aplikasi TA\Medical Checkup Machine_BU_03\Medical Checkup Machine\Medical Checkup Machine\obj\Debug\Medical_Checkup_Machine.admin_page.resources
+C:\Users\LAILIKA\Documents\Aplikasi TA\Medical Checkup Machine_BU_03\Medical Checkup Machine\Medical Checkup Machine\obj\Debug\Medical_Checkup_Machine.dashboard.resources
+C:\Users\LAILIKA\Documents\Aplikasi TA\Medical Checkup Machine_BU_03\Medical Checkup Machine\Medical Checkup Machine\obj\Debug\Medical_Checkup_Machine.edit_pasien.resources
+C:\Users\LAILIKA\Documents\Aplikasi TA\Medical Checkup Machine_BU_03\Medical Checkup Machine\Medical Checkup Machine\obj\Debug\Medical_Checkup_Machine.welcome_page.resources
+C:\Users\LAILIKA\Documents\Aplikasi TA\Medical Checkup Machine_BU_03\Medical Checkup Machine\Medical Checkup Machine\obj\Debug\Medical_Checkup_Machine.hasil_pemeriksaan.resources
+C:\Users\LAILIKA\Documents\Aplikasi TA\Medical Checkup Machine_BU_03\Medical Checkup Machine\Medical Checkup Machine\obj\Debug\Medical_Checkup_Machine.homepage.resources
+C:\Users\LAILIKA\Documents\Aplikasi TA\Medical Checkup Machine_BU_03\Medical Checkup Machine\Medical Checkup Machine\obj\Debug\Medical_Checkup_Machine.instruksi.resources
+C:\Users\LAILIKA\Documents\Aplikasi TA\Medical Checkup Machine_BU_03\Medical Checkup Machine\Medical Checkup Machine\obj\Debug\Medical_Checkup_Machine.lihat_data_pasien.resources
+C:\Users\LAILIKA\Documents\Aplikasi TA\Medical Checkup Machine_BU_03\Medical Checkup Machine\Medical Checkup Machine\obj\Debug\Medical_Checkup_Machine.login.resources
+C:\Users\LAILIKA\Documents\Aplikasi TA\Medical Checkup Machine_BU_03\Medical Checkup Machine\Medical Checkup Machine\obj\Debug\Medical_Checkup_Machine.Resources.resources
+C:\Users\LAILIKA\Documents\Aplikasi TA\Medical Checkup Machine_BU_03\Medical Checkup Machine\Medical Checkup Machine\obj\Debug\Medical_Checkup_Machine.pasien.resources
+C:\Users\LAILIKA\Documents\Aplikasi TA\Medical Checkup Machine_BU_03\Medical Checkup Machine\Medical Checkup Machine\obj\Debug\Medical_Checkup_Machine.pemeriksaan.resources
+C:\Users\LAILIKA\Documents\Aplikasi TA\Medical Checkup Machine_BU_03\Medical Checkup Machine\Medical Checkup Machine\obj\Debug\Medical_Checkup_Machine.profil.resources
+C:\Users\LAILIKA\Documents\Aplikasi TA\Medical Checkup Machine_BU_03\Medical Checkup Machine\Medical Checkup Machine\obj\Debug\Medical Checkup Machine.vbproj.GenerateResource.Cache
+C:\Users\LAILIKA\Documents\Aplikasi TA\Medical Checkup Machine_BU_03\Medical Checkup Machine\Medical Checkup Machine\obj\Debug\Medical Checkup Machine.exe.manifest
+C:\Users\LAILIKA\Documents\Aplikasi TA\Medical Checkup Machine_BU_03\Medical Checkup Machine\Medical Checkup Machine\obj\Debug\Medical Checkup Machine.application
+C:\Users\LAILIKA\Documents\Aplikasi TA\Medical Checkup Machine_BU_03\Medical Checkup Machine\Medical Checkup Machine\obj\Debug\Medical Checkup Machine.TrustInfo.xml
